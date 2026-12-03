@@ -6,8 +6,7 @@ Cada tarjeta es un issue del repositorio del curso.
 | Columna | Significado | Cómo entra una tarjeta |
 |---|---|---|
 | **Todo** | Tareas pendientes, aún sin empezar | Automáticamente, al crear el issue |
-| **Doing** | Tareas en curso (máximo 3 a la vez) | A mano, arrastrando la tarjeta al
-empezar |
+| **Doing** | Tareas en curso (máximo 3 a la vez) | A mano, arrastrando la tarjeta al empezar |
 | **Done** | Tareas terminadas | Automáticamente, al cerrar el issue |
 
 ## Normas
